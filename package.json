@@ -1,0 +1,17 @@
+{
+  "name": "crypto-websocket-starter",
+  "version": "1.0.0",
+  "description": "Стартовый шаблон проекта. Сервер, подключение к Binance, обработка данных и оформление выполняются по видеоуроку.",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
